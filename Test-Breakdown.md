@@ -10,7 +10,9 @@
 <ins>The first part is a test asking specific questions about html and css</ins>
 * This test may be a short portion of the test itself but will give easy points that make a big impact in the end.
 * There will be a mix up of both html and css questions that can range from just about anything. Questions are going to be very niche and specific that will most likely never be used in the actual design portion of the test but still very good to know.
+<br />
 <ins>There will be two probable ways the test will be formatted for the design portion</ins>
+
 * The first one and most likely the outdated one (as of 2024 state test) is going to be where the providers give out the test with all the instructions clearly describing what needs to be done, they will give you the css needed as well as what tags should be used in the html. They will <b>NOT</b> give you everything exactly but vague wording to show you how the design should be made. On the final sheet of the instructions a finished colored picture of the design will be given as well to base off of what the final product should look like.
 * The second and most recent test will be formatted in a way where contestants are given the design of the page they are supposed to make, this will either be given on the paper test sheet or given as a png in the files on the computer that you take the test on. But what differs this one from the outdated format is that less specifications are given and for the most recent test (state 2024), they will specify the type of css styling that should be used (flex-box or grid-layout) and tell you some parameters for the html and from there you need to follow those steps to make an accurate design of the webpage.
 
